@@ -1,0 +1,1 @@
+# Base Estrutural do Rust
